@@ -1,0 +1,22 @@
+# Unreal Engine: generated on build or editor run
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+Build/
+
+# Generated in plugins too
+Plugins/**/Binaries/
+Plugins/**/Intermediate/
+
+# IDE / generated project files (regenerated from the .uproject)
+.vscode/
+.idea/
+*.code-workspace
+Makefile
+*.sln
+*.suo
+*.vcxproj*
+CMakeLists.txt
+compile_commands.json
+.cache/
